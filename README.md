@@ -1,4 +1,6 @@
-npm install santucho@latest
+pnpm create santucho@latest
+pnpm install santucho-skills
+
 SKILLS:
 - HTML </>
 - .CSS {}
