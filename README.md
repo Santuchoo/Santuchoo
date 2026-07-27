@@ -8,6 +8,7 @@ SKILLS:
 - const JAVASCRIPT = ()=> {}
 - if PYTHON:
 - React.jsx [Learning]
+- TypeScript [Learning]
 - GIT push origin
 - GITHUB
 - VSCODE
@@ -16,6 +17,5 @@ SKILLS:
 Goals:
 -  C1 ENGLISH
 -  ASTRO
--  TypeScript
 -  GSAP
 > And whatever you need... Always willing to keep learning
