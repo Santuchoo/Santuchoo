@@ -7,12 +7,14 @@ SKILLS:
 - @import "tailwindcss";
 - const JAVASCRIPT = ()=> {}
 - if PYTHON:
-- React.jsx [Learning]
-- TypeScript [Learning]
+- React.tsx
+- type TypeScript = string
 - GIT push origin
 - GITHUB
 - VSCODE
-- B1+ ENGLISH heading towards B2
+- B2 ENGLISH
+- Docker [Learning]
+- Node [Learning]
 
 Goals:
 -  C1 ENGLISH
