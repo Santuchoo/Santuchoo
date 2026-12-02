@@ -13,11 +13,11 @@ SKILLS:
 - GITHUB
 - VSCODE
 - B2 ENGLISH
-- Docker [Learning]
-- Node [Learning]
-
+- GSAP [basic, learning]
+  
 Goals:
 -  C1 ENGLISH
 -  ASTRO
--  GSAP
+-  Docker
+-  Node
 > And whatever you need... Always willing to keep learning
