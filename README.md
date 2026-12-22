@@ -1,5 +1,5 @@
-pnpm create santucho@latest
-pnpm install santucho-skills
+bun init
+bun install santucho-skills
 
 SKILLS:
 - HTML </>
