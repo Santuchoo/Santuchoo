@@ -12,8 +12,10 @@ SKILLS:
 - GIT push origin
 - GITHUB
 - VSCODE
+- GSAP [learning]
+- Github Actions [learning]
+- Bun
 - B2 ENGLISH
-- GSAP [basic, learning]
   
 Goals:
 -  C1 ENGLISH
